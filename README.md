@@ -13,7 +13,9 @@
 
 - 🔭 Lõpetasin oma Failiserveri kallal töötamise https://github.com/maidla63/failiserver
 
-- Alustan uut projekti varsti :)
+- 🔭 Töötan culine.ee arendusega. 
+
+- 🔭 Hiiumaa simulaator https://github.com/maidla63/Hiiumaasimulaator
 
 # 🪷 Connect With Me:
 <p align="left">
