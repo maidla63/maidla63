@@ -43,7 +43,7 @@ Hiiumaa simulaator: open-world 3D browser game set on the island of Hiiumaa, mad
 
 <p align="center">
   <a href="https://culine.ee">
-    <img src="https://raw.githubusercontent.com/maidla63/maidla63/main/assets/culine-banner.png" width="100%" alt="Culine.ee – koolitoit õpilaste pilgu läbi" />
+    <img src="./culine-banner.png" width="100%" alt="Culine.ee – koolitoit õpilaste pilgu läbi" />
   </a>
 </p>
 
