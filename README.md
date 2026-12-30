@@ -28,3 +28,12 @@
 ![](https://github-readme-stats.shion.dev/api?username=maidla63&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=maidla63&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=maidla63&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+# 🌸 Hiiumaa Simulaator
+
+<p align="center">
+  <a href="https://github.com/maidla63/Hiiumaasimulaator"><img src="https://raw.githubusercontent.com/Kosminisk/Hiiumaasimulaator/main/docs/pildid/banner.jpg" width="100%" alt="Hiiumaa simulaator: a red BMW below Kõpu lighthouse"/></a>
+</p>
+
+Hiiumaa simulaator: open-world 3D browser game set on the island of Hiiumaa, made together with Kosminisk
+Culine: student-led platform for reviewing school meals
